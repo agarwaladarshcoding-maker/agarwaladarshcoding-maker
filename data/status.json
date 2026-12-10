@@ -22,31 +22,31 @@
     }
   ],
   "failures": [],
-  "generated": "09 Dec 2026 21:03 UTC",
+  "generated": "10 Dec 2026 22:48 UTC",
   "languages": [
     {
       "name": "Python",
-      "pct": 80.7
+      "pct": 75.8
     },
     {
       "name": "TypeScript",
-      "pct": 15.4
+      "pct": 19.8
     },
     {
       "name": "C++",
-      "pct": 1.6
+      "pct": 1.5
+    },
+    {
+      "name": "Go",
+      "pct": 1.2
     },
     {
       "name": "JavaScript",
       "pct": 1.2
     },
     {
-      "name": "Go",
-      "pct": 0.6
-    },
-    {
       "name": "PLpgSQL",
-      "pct": 0.4
+      "pct": 0.3
     },
     {
       "name": "C",
