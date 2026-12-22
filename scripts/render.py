@@ -54,7 +54,7 @@ STACK = [
         "RAG and retrieval", "Ollama", "Embeddings",
     ]),
     ("INFRA / OTHER", [
-        "Docker / Compose", "GitHub Actions", "Linux",
+        "Docker / Kubernetes", "GitHub Actions", "Linux",
         "TypeScript / Next.js", "C++17", "Vercel / Render",
     ]),
 ]

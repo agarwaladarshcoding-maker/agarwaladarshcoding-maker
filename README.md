@@ -18,6 +18,10 @@ output and publish the numbers, including the misses.
 
 B.Tech CSDE at **IIIT Pune** (’29) · CGPA 9.38/10 · open to **backend and AI infrastructure internships**.
 
+**Right now:** backend engineering and competitive programming, while learning machine learning.
+On the ML side I have built retrieval with claim-level verification, a market-regime model for an execution
+research paper, and [classical ML from scratch](https://github.com/agarwaladarshcoding-maker/ml-from-scratch) in NumPy.
+
 🏅 3rd place, **Code Auditor** grand finale (Techfest, IIT Bombay × Kodin, 2026) · 1st place, first-year CP contest, IIIT Pune
 
 ---
@@ -26,9 +30,9 @@ B.Tech CSDE at **IIIT Pune** (’29) · CGPA 9.38/10 · open to **backend and AI
 
 | Project | What it does | Stack |
 |---|---|---|
-| **ZeroScaler** (team of 3, private repo) | Zero-trust security gateway for AI-agent tool calls over MCP. Live-model attack success went from 85/414 to 0/414, at 22–37 ms p50 per call. | `Python` `MCP` `Redis` `Docker` |
+| **ZeroScaler** (team of 4, private repo) | Zero-trust security gateway for AI-agent tool calls over MCP. Live-model attack success went from 85/414 to 0/414, at 22–37 ms p50 per call. | `Python` `MCP` `Redis` `Docker` |
 | **[Haqdaar](https://github.com/agarwaladarshcoding-maker/haqdaar-v3)** | Phone helpline for government schemes: talk in 5 Indian languages or press keys. Model routing with timeouts, failover and a spend cap. | `Python` `FastAPI` `Twilio` |
-| **[Lockout](https://github.com/agarwaladarshcoding-maker/Lockout-website)** ([live](https://lockout-website-agarwaladarshcoding-8739s-projects.vercel.app)) | Real-time 1v1 Codeforces matches. One goroutine per match room, solves verified server-side. | `Go` `PostgreSQL` `Redis` `Next.js` |
+| **[Lockout](https://github.com/agarwaladarshcoding-maker/Lockout-website)** ([live](https://lockout-website-agarwaladarshcoding-8739s-projects.vercel.app)) | Real-time 1v1 Codeforces matches. One goroutine per match room, solves verified server-side, Kubernetes manifests. | `Go` `PostgreSQL` `Redis` `Kubernetes` |
 | **[Lockout Bot](https://github.com/agarwaladarshcoding-maker/lockout-bot)** | The same game on Discord, with crash recovery and offline tests. | `Python` `asyncio` `SQLite` |
 | **[Agent Pool](https://github.com/agarwaladarshcoding-maker/agent-pool)** | VS Code extension that runs coding-agent CLIs as a team, with provider health and quota checks. | `TypeScript` `React` |
 | **[Verity](https://github.com/agarwaladarshcoding-maker/verity-embeddathon)** | Android app that checks forwarded scheme and scam messages in 23 languages (BharatGen Embeddathon). | `Flutter` `embeddings` |
