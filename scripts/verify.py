@@ -32,6 +32,7 @@ TIMEOUT = 20
 # because these being down is a real failure, not a dead bookmark.
 DEMOS = [
     ("portfolio", "https://know-about-adarsh.vercel.app"),
+    ("lockout", "https://lockout-website-agarwaladarshcoding-8739s-projects.vercel.app"),
     # The Medical RAG demo front end is deployed at medical-rag-demo.vercel.app
     # but its /api/ask returns 503 until CHAT_API_KEY is set on that Vercel
     # project. Uncomment once the key is in place — checking the front page
@@ -41,12 +42,15 @@ DEMOS = [
 
 # Repos the README claims exist and are public.
 PINNED = [
+    "haqdaar-v3",
+    "Lockout-website",
+    "lockout-bot",
+    "agent-pool",
+    "verity-embeddathon",
     "Advanced-Medical-Based-RAG-System",
-    "AgentWatcher",
-    "Amber-Student-Chatbot",
-    "Algorithmic_Portfolio_Manager",
     "High-Frequency-Order-Book",
     "Monte-Carlo-Project-Simulator",
+    "ml-from-scratch",
 ]
 
 # Hosts that answer automated requests with a refusal rather than the page, as

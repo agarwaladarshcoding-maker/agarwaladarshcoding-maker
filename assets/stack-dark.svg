@@ -5,48 +5,48 @@
 <rect width="1200" height="356" rx="14" fill="url(#sbg)"/>
 <rect x="0.5" y="0.5" width="1199" height="355" rx="14" stroke="#1e2c3d"/>
 <text x="44" y="46" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="12.5" letter-spacing="3.4" fill="#3ddc97">STACK</text>
-<text x="44" y="86" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="12" letter-spacing="1.6" fill="#e6edf3">AI / ML</text>
+<text x="44" y="86" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="12" letter-spacing="1.6" fill="#e6edf3">BACKEND</text>
 <rect x="44" y="96" width="30" height="2" rx="1" fill="#58a6ff"/>
 <circle cx="48" cy="120" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="62" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">PyTorch</text>
+<text x="62" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Python / FastAPI</text>
 <circle cx="48" cy="144" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="62" y="148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Transformers / HF</text>
+<text x="62" y="148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Go</text>
 <circle cx="48" cy="168" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="62" y="172" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">RAG &amp; retrieval</text>
+<text x="62" y="172" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">REST and WebSockets</text>
 <circle cx="48" cy="192" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="62" y="196" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">LoRA fine-tuning</text>
+<text x="62" y="196" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">PostgreSQL</text>
 <circle cx="48" cy="216" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="62" y="220" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">scikit-learn</text>
+<text x="62" y="220" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Redis</text>
 <circle cx="48" cy="240" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="62" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">OpenCV</text>
-<text x="448" y="86" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="12" letter-spacing="1.6" fill="#e6edf3">QUANT / SYSTEMS</text>
+<text x="62" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">SQLite</text>
+<text x="448" y="86" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="12" letter-spacing="1.6" fill="#e6edf3">AI / AGENTS</text>
 <rect x="448" y="96" width="30" height="2" rx="1" fill="#58a6ff"/>
 <circle cx="452" cy="120" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="466" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">C++17 / 20</text>
+<text x="466" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">MCP</text>
 <circle cx="452" cy="144" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="466" y="148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">NumPy / Pandas</text>
+<text x="466" y="148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">LLM routing and fallback</text>
 <circle cx="452" cy="168" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="466" y="172" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Monte Carlo</text>
+<text x="466" y="172" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Prompt-injection defence</text>
 <circle cx="452" cy="192" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="466" y="196" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Limit order books</text>
+<text x="466" y="196" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">RAG and retrieval</text>
 <circle cx="452" cy="216" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="466" y="220" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Statistical arbitrage</text>
+<text x="466" y="220" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Ollama</text>
 <circle cx="452" cy="240" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="466" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">PCA factor models</text>
-<text x="836" y="86" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="12" letter-spacing="1.6" fill="#e6edf3">WEB / INFRA</text>
+<text x="466" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Embeddings</text>
+<text x="836" y="86" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="12" letter-spacing="1.6" fill="#e6edf3">INFRA / OTHER</text>
 <rect x="836" y="96" width="30" height="2" rx="1" fill="#58a6ff"/>
 <circle cx="840" cy="120" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="854" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">TypeScript</text>
+<text x="854" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Docker / Compose</text>
 <circle cx="840" cy="144" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="854" y="148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">React / Next.js</text>
+<text x="854" y="148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">GitHub Actions</text>
 <circle cx="840" cy="168" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="854" y="172" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Node / Express</text>
+<text x="854" y="172" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Linux</text>
 <circle cx="840" cy="192" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="854" y="196" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">MongoDB</text>
+<text x="854" y="196" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">TypeScript / Next.js</text>
 <circle cx="840" cy="216" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="854" y="220" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Tailwind CSS</text>
+<text x="854" y="220" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">C++17</text>
 <circle cx="840" cy="240" r="2.5" fill="#3ddc97" opacity="0.75"/>
-<text x="854" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">GitHub Actions</text>
+<text x="854" y="244" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" fill="#8b98a5">Vercel / Render</text>
 <text x="44" y="286" font-family="ui-monospace,SFMono-Regular,SF Mono,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.5" fill="#5a6874">LANGUAGE DISTRIBUTION — MEASURED FROM PUBLIC REPOS</text>
 <rect x="44.0" y="298" width="737.3" height="12" fill="#3ddc97" opacity="0.9" rx="6"><animate attributeName="height" values="0;12" dur="0.7s" begin="0.00s" fill="freeze"/><animate attributeName="y" values="310;298" dur="0.7s" begin="0.00s" fill="freeze"/></rect>
 <rect x="781.3" y="298" width="269.1" height="12" fill="#58a6ff" opacity="0.9" rx="0"><animate attributeName="height" values="0;12" dur="0.7s" begin="0.08s" fill="freeze"/><animate attributeName="y" values="310;298" dur="0.7s" begin="0.08s" fill="freeze"/></rect>

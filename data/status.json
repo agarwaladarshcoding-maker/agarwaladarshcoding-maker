@@ -1,28 +1,28 @@
 {
   "ok": true,
   "checks": {
-    "passed": 19,
-    "total": 19
+    "passed": 26,
+    "total": 26
   },
   "groups": [
     {
       "name": "links",
-      "passed": 12,
-      "total": 12
+      "passed": 15,
+      "total": 15
     },
     {
       "name": "demos",
-      "passed": 1,
-      "total": 1
+      "passed": 2,
+      "total": 2
     },
     {
       "name": "repos",
-      "passed": 6,
-      "total": 6
+      "passed": 9,
+      "total": 9
     }
   ],
   "failures": [],
-  "generated": "21 Dec 2026 15:27 UTC",
+  "generated": "22 Dec 2026 11:37 UTC",
   "languages": [
     {
       "name": "Python",

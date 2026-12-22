@@ -39,23 +39,23 @@ NB = "&#160;"
 
 # Phrases for the typing line in the header.
 PHRASES = [
-    "retrieval systems that verify their own answers",
-    "claim-level hallucination detection",
-    "PyTorch · RAG · agents · C++ fast paths",
+    "gateways that check every agent tool call",
+    "model routing that survives a failing provider",
+    "Python · Go · Redis · PostgreSQL · MCP",
 ]
 
 STACK = [
-    ("AI / ML", [
-        "PyTorch", "Transformers / HF", "RAG & retrieval",
-        "LoRA fine-tuning", "scikit-learn", "OpenCV",
+    ("BACKEND", [
+        "Python / FastAPI", "Go", "REST and WebSockets",
+        "PostgreSQL", "Redis", "SQLite",
     ]),
-    ("QUANT / SYSTEMS", [
-        "C++17 / 20", "NumPy / Pandas", "Monte Carlo",
-        "Limit order books", "Statistical arbitrage", "PCA factor models",
+    ("AI / AGENTS", [
+        "MCP", "LLM routing and fallback", "Prompt-injection defence",
+        "RAG and retrieval", "Ollama", "Embeddings",
     ]),
-    ("WEB / INFRA", [
-        "TypeScript", "React / Next.js", "Node / Express",
-        "MongoDB", "Tailwind CSS", "GitHub Actions",
+    ("INFRA / OTHER", [
+        "Docker / Compose", "GitHub Actions", "Linux",
+        "TypeScript / Next.js", "C++17", "Vercel / Render",
     ]),
 ]
 
@@ -95,7 +95,7 @@ def header(t):
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" '
         f'viewBox="0 0 {W} {H}" fill="none" role="img" '
-        f'aria-label="Adarsh Agarwala — AI/ML engineer, retrieval and agent systems">',
+        f'aria-label="Adarsh Agarwala — backend and AI-agent infrastructure">',
         "<defs>",
         f'<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">'
         f'<stop offset="0" stop-color="{t["bg1"]}"/>'
@@ -121,9 +121,9 @@ def header(t):
     # ── left: identity ──
     out += [
         f'<text x="52" y="54" xml:space="preserve" font-family="{MONO}" '
-        f'font-size="12.5" letter-spacing="3.4" fill="{t["accent"]}">AI / ML'
+        f'font-size="12.5" letter-spacing="3.4" fill="{t["accent"]}">BACKEND'
         f'<tspan fill="{t["faint"]}">{NB}·{NB}</tspan>'
-        f'<tspan fill="{t["accent2"]}">QUANTITATIVE SYSTEMS</tspan></text>',
+        f'<tspan fill="{t["accent2"]}">AI INFRASTRUCTURE</tspan></text>',
 
         f'<text x="52" y="100" font-family="{SANS}" font-size="40" '
         f'font-weight="700" letter-spacing="0.6" fill="{t["text"]}">'
@@ -137,7 +137,7 @@ def header(t):
         f'keySplines="0.2 0.8 0.2 1" keyTimes="0;1" values="0;72"/></rect>',
 
         f'<text x="52" y="153" font-family="{SANS}" font-size="17" '
-        f'fill="{t["muted"]}">AI/ML engineer · retrieval, RAG and agent systems'
+        f'fill="{t["muted"]}">Backend engineer · agent gateways and real-time systems'
         f'</text>',
     ]
 
@@ -199,7 +199,7 @@ def header(t):
 
     out.append(
         f'<text x="52" y="240" xml:space="preserve" font-family="{MONO}" '
-        f'font-size="13" fill="{t["faint"]}">B.Tech CSE, IIIT Pune ’29'
+        f'font-size="13" fill="{t["faint"]}">B.Tech CSDE, IIIT Pune ’29'
         f'<tspan fill="{t["muted"]}">{NB}{NB}·{NB}{NB}</tspan>CGPA 9.38/10'
         f'<tspan fill="{t["muted"]}">{NB}{NB}·{NB}{NB}</tspan>India</text>'
     )
