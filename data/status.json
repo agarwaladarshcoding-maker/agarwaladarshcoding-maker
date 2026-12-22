@@ -1,14 +1,14 @@
 {
   "ok": true,
   "checks": {
-    "passed": 26,
-    "total": 26
+    "passed": 27,
+    "total": 27
   },
   "groups": [
     {
       "name": "links",
-      "passed": 15,
-      "total": 15
+      "passed": 16,
+      "total": 16
     },
     {
       "name": "demos",
@@ -22,35 +22,35 @@
     }
   ],
   "failures": [],
-  "generated": "22 Dec 2026 11:57 UTC",
+  "generated": "22 Dec 2026 12:19 UTC",
   "languages": [
     {
       "name": "Python",
-      "pct": 66.3
+      "pct": 74.1
     },
     {
       "name": "TypeScript",
-      "pct": 24.2
+      "pct": 18.2
     },
     {
       "name": "Dart",
-      "pct": 4.3
-    },
-    {
-      "name": "C++",
-      "pct": 1.9
-    },
-    {
-      "name": "Go",
-      "pct": 1.5
+      "pct": 3.2
     },
     {
       "name": "JavaScript",
-      "pct": 1.3
+      "pct": 1.5
+    },
+    {
+      "name": "C++",
+      "pct": 1.4
+    },
+    {
+      "name": "Go",
+      "pct": 1.1
     },
     {
       "name": "PLpgSQL",
-      "pct": 0.4
+      "pct": 0.3
     }
   ]
 }

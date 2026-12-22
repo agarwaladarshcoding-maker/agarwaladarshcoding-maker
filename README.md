@@ -30,7 +30,7 @@ research paper, and [classical ML from scratch](https://github.com/agarwaladarsh
 
 | Project | What it does | Stack |
 |---|---|---|
-| **ZeroScaler** (team of 4, private repo) | Zero-trust security gateway for AI-agent tool calls over MCP. Live-model attack success went from 85/414 to 0/414, at 22–37 ms p50 per call. | `Python` `MCP` `Redis` `Docker` |
+| [**ZeroScaler**](https://github.com/agarwaladarshcoding-maker/zeroscaler) (team of 4, top 8 at IIT Bombay × Zscaler) | Zero-trust security gateway for AI-agent tool calls over MCP. Live-model attack success went from 85/414 to 0/414, at 22–37 ms p50 per call. | `Python` `MCP` `Redis` `Docker` |
 | **[Haqdaar](https://github.com/agarwaladarshcoding-maker/haqdaar-v3)** | Phone helpline for government schemes: talk in 5 Indian languages or press keys. Model routing with timeouts, failover and a spend cap. | `Python` `FastAPI` `Twilio` |
 | **[Lockout](https://github.com/agarwaladarshcoding-maker/Lockout-website)** ([live](https://lockout-website-agarwaladarshcoding-8739s-projects.vercel.app)) | Real-time 1v1 Codeforces matches. One goroutine per match room, solves verified server-side, Kubernetes manifests. | `Go` `PostgreSQL` `Redis` `Kubernetes` |
 | **[Lockout Bot](https://github.com/agarwaladarshcoding-maker/lockout-bot)** | The same game on Discord, with crash recovery and offline tests. | `Python` `asyncio` `SQLite` |
